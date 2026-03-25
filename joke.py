@@ -1,6 +1,6 @@
 import streamlit as st
 import requests
-st.("🤣 Random Joke Generator")
+st.title("🤣 Random Joke Generator")
 
 if st.button("Get Joke"):
     url = "https://official-joke-api.appspot.com/random_joke"
